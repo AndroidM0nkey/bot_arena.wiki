@@ -100,6 +100,8 @@ API библиотеки указани ниже описания новых с�
     respawn_food: FoodRespawnBehavior   Как респаунить еду при её поедании.
     open: RoomOpenness                  Открытость комнаты для других игроков (по умолчанию: Closed).
     max_turns: Optional[int]            Лимит на количество ходов, после которого игра завершается (None значит отсутствие лимита)
+    turn_timeout_seconds: Optional[float]  Лимит на время хода в секундах. None означает отсутствие лимита
+
 
 #### Варианты FoodRespawnBehavior:
 
